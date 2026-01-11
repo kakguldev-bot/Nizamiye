@@ -1,0 +1,10 @@
+name: Nizamiye
+version: 1.0.0-SNAPSHOT
+main: me.kerem158.Nizamiye.Nizamiye
+author: kerem158
+api-version: 1.21
+commands:
+  nizamiye:
+    description: Nizamiye ana yönetim komutu.
+    usage: /<command> [yenile]
+    permission: nizamiye.admin

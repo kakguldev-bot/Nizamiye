@@ -1,0 +1,22 @@
+# Nizamiye - Ayar Dosyası
+# Sunucu disiplini ve nizamını buradan kontrol edin.
+
+mesajlar:
+  prefix: "&8[&4Nizamiye&8] &7"
+  giris-mesajı: "%player% sunucuya giriş yaptı. Düzen sağlandı."
+  hosgeldin-mesajı: "Nizamiye'ye hoş geldin, %player%. Kurallara uyun, nizamı bozmayın."
+  yetki-yok: "&cBu nizamı sağlamak için yeterli yetkiniz bulunmuyor."
+  yenilendi: "&aNizam ayarları başarıyla tazelendi."
+  sohbet-uyari: "&cNizam dışı kelime kullanımı tespit edildi!"
+  link-yasak: "&cSunucuda dış bağlantı (link) paylaşımı yasaktır!"
+
+ayarlar:
+  giris-mesajlarini-temizle: true
+  ozel-hosgeldin-mesajı-aktif: true
+  sohbet-koruması-aktif: true
+  link-koruması-aktif: true
+
+# Engellenen kelimeleri buraya ekleyin (Linkler otomatik engellenir)
+yasakli-kelimeler:
+  - "kufur1"
+  - "kufur2"
